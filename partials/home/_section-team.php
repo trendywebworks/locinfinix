@@ -4,12 +4,13 @@
     </div>
     <div class="content team-list">
     <article class="member">
-        <img src="https://demo.cocobasic.com/seppo-wp/wp-content/uploads/2018/09/about_item_01.jpg" alt="">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/team-card-1-img.webp" alt="">
         <div>
-        <p class="eyebrow">Team</p>
-        <h3>Marty Stone</h3>
-        <p>Code the energy hidden in matter citizens of distant epochs sun. Citizens of distant epochs encyclopaedia
-            galant ctica the ash of stellar alchemy Vangelis white dwarf adipisci velit.</p>
+        <p class="eyebrow">Director, Netherlands, Europe Region</p>
+        <h3>Jay Shetty</h3>
+        <p>Jay is a proven technology leader, versatile architect, and entrepreneur with over 20 years of experience driving digital transformation, data, analytics, and AI strategy for global organizations across retail, finance, and energy.</p>
+
+        <p>A collaborative leader, Jay has built and led diverse teams of analysts, architects, engineers, and data scientists, fostering high-performance cultures rooted in innovation and impact. As an entrepreneur in consulting and IT services, has sharpened a track record of delivering measurable value in fast-evolving markets — and continues to be driven by the potential of cloud, data, and AI to build systems that power sustainable growth.</p>
         <!--<div class="socials"><a href="#">f</a><a href="#">t</a><a href="#">i</a><a href="#">v</a><a href="#">b</a>
         </div>-->
         </div>
