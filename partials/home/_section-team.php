@@ -18,7 +18,7 @@
         <img src="https://demo.cocobasic.com/seppo-wp/wp-content/uploads/2018/09/about_item_02.jpg" alt="">
         <div>
         <p class="eyebrow">Team</p>
-        <h3>John Williams</h3>
+        <h3>The People, Redefined</h3>
         <p>Behind every successful localization release is a team that has spent years mastering the craft of
             Localization Testing. While we keep the spotlight on our work rather than on individual names, what
             defines us is consistent: deep technical expertise, disciplined engineering practices, and an unwavering
