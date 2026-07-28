@@ -15,7 +15,7 @@
         </div>
     </article>
     <article class="member reverse">
-        <img src="https://demo.cocobasic.com/seppo-wp/wp-content/uploads/2018/09/about_item_02.jpg" alt="">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/team-card-2-img.webp" alt="">
         <div>
         <p class="eyebrow">Team</p>
         <h3>The People, Redefined</h3>
