@@ -4,9 +4,9 @@
     </div>
     <div class="portfolio-grid">
     <a class="portfolio-item tall" href="#"><img
-        src="../../assets/images/portfolio-products.webp" alt=""><span><small>PRODUCTS</small>CAD/CAM</span></a>
+        src="<?php echo get_template_directory_uri(); ?>/assets/images/portfolio-products.webp" alt=""><span><small>PRODUCTS</small>CAD/CAM</span></a>
     <a class="portfolio-item" href="#"><img
-        src="../../assets/images/portfolio-web.webp"
+        src="<?php echo get_template_directory_uri(); ?>/assets/images/portfolio-web.webp"
         alt=""><span><small>WEB</small>e-Commerce<br>Healthcare<br>Fashion</span></a>
     <a class="portfolio-item" href="#"><img
         src="https://demo.cocobasic.com/seppo-wp/wp-content/uploads/2018/09/portfolio_item_03.jpg"
