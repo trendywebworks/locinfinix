@@ -382,10 +382,10 @@ img {
 #skills .copy-block p {
   max-width: 525px;
   margin: 0 0 66px;
-  color: #b3b3b3;
+  color: #000;
   font-size: 18px;
   line-height: 1.95;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 #skills .button {
@@ -401,9 +401,9 @@ img {
 }
 
 p {
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.95;
-  color: #777;
+  color: #000;
 }
 
 .black p {
@@ -1046,7 +1046,7 @@ p {
 }
 
 .skill strong {
-  color: #b3b3b3;
+  color: #000;
   font-size: 50px;
   line-height: .92;
   font-weight: 400;
@@ -1055,7 +1055,7 @@ p {
 .skill span {
   display: block;
   margin-bottom: 8px;
-  color: #b3b3b3;
+  color: #000;
   font-size: 23px;
   line-height: 1;
   font-weight: 700;
@@ -1141,7 +1141,7 @@ p {
   color: #bfbfbf;
   font-size: 18px;
   line-height: 1.95;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .contact-form {
@@ -1232,10 +1232,10 @@ p {
 #contact .copy-block p {
   max-width: 548px;
   margin: 0;
-  color: #b3b3b3;
+  color: #000;
   font-size: 18px;
   line-height: 1.95;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .line-socials {
