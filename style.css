@@ -1188,7 +1188,8 @@ p {
 }
 
 .contact-form input {
-  height: 32px;
+  height: 50px;
+  margin: 0 0 10px 0;
 }
 
 .contact-form textarea {
