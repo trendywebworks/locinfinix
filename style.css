@@ -475,8 +475,8 @@ p {
   z-index: 1;
   max-width: 310px;
   margin: 0;
-  color: #bfbfbf;
-  font-size: 20px;
+  color: #fff;
+  font-size: 18px;
   line-height: 1.75;
   font-weight: 400;
 }
@@ -1193,8 +1193,9 @@ p {
 }
 
 .contact-form textarea {
-  min-height: 128px;
+  min-height: 100px;
   resize: vertical;
+  margin: 0 0 10px 0;
 }
 
 .contact-form ::placeholder {
@@ -1440,7 +1441,7 @@ p {
   color: rgba(255, 255, 255, .8);
   font-size: 14px;
   line-height: 1.4;
-  font-weight: 500;
+  font-weight: 400;
   text-align: left;
 }
 
