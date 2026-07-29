@@ -4,18 +4,15 @@
     </div>
     <div class="content split">
     <div class="copy-block">
-        <p class="eyebrow">OUR NUMBERS</p>
-        <h2>Check our <br>Skills</h2>
-        <p>Code the energy hidden in matter citizens of distant epochs from which we spring drake equation perga
-        inconspicuous motespatch clean designed code and energy matter.</p>
-        <a href="#portfolio" class="button">LEARN MORE</a>
+        <p class="eyebrow">OUR EXPERTISE</p>
+        <h2>Localization Testing at Scale</h2>
+        <p>Every localized release carries risk that functional testing alone won't catch — text that doesn't fit once translated, broken layouts, untranslated strings left behind, or features that quietly stop working in a specific locale. LocInfiniX builds and maintains automated regression suites that run across every locale build, on every release, integrated directly into your CI/CD pipeline — so locale-specific bugs are caught early, not after launch.</p>
     </div>
     <div class="skills-list">
-        <div class="skill" style="--value:75%"><strong>75%</strong><span>Creativity</span><i></i></div>
-        <div class="skill" style="--value:45%"><strong>45%</strong><span>Cooking</span><i></i></div>
-        <div class="skill" style="--value:90%"><strong>90%</strong><span>PhP</span><i></i></div>
-        <div class="skill" style="--value:65%"><strong>65%</strong><span>Marketing</span><i></i></div>
-        <div class="skill" style="--value:85%"><strong>85%</strong><span>Design</span><i></i></div>
+        <div class="skill" style="--value:75%"><strong>30%</strong><span>Faster Release</span><i></i></div>
+        <div class="skill" style="--value:45%"><strong>25%</strong><span>Cost Reduction through Automation</span><i></i></div>
+        <div class="skill" style="--value:90%"><strong>40%</strong><span>Reusable Regression Test Suit</span><i></i></div>
+        <div class="skill" style="--value:65%"><strong>10K+</strong><span>Test Script Development Experience</span><i></i></div>
     </div>
     </div>
 </section>

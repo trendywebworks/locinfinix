@@ -3,28 +3,28 @@
     <h2>MILESTONES</h2>
     </div>
     <ul class="content milestone-grid">
-    <li><strong>135</strong>
+    <li><strong>15+</strong>
         <div>
-        <h3>Terabytes of files uploaded</h3>
-        <p>Nulla ac laoreet est, a mollis nibh. Aenean eget auctor velit quis pharetra.</p>
+        <h3>Locales & Languages Tested</h3>
+        <p>We work on all East Asian and European languages for non-Linguistic localization testing.</p>
         </div>
     </li>
-    <li><strong>67K</strong>
+    <li><strong>20+</strong>
         <div>
-        <h3>Lines of CSS code wrote</h3>
-        <p>Nulla ac laoreet est, a mollis nibh. Aenean eget auctor velit quis pharetra.</p>
+        <h3>Technical Experts</h3>
+        <p>Our QA specialists with hands-on experience across automation frameworks, CI/CD pipelines, and multi-locale test design.</p>
         </div>
     </li>
-    <li><strong>74</strong>
+    <li><strong>10K+</strong>
         <div>
-        <h3>Cups of coffee drinked per week</h3>
-        <p>Nulla ac laoreet est, a mollis nibh. Aenean eget auctor velit quis pharetra.</p>
+        <h3>Hours of Test Script Execution</h3>
+        <p>We execute and achieve maximum pass rate through continuous execution of test scripts on various platforms.</p>
         </div>
     </li>
-    <li><strong>389</strong>
+    <li><strong>100+</strong>
         <div>
-        <h3>Happy clients served this year</h3>
-        <p>Nulla ac laoreet est, a mollis nibh. Aenean eget auctor velit quis pharetra.</p>
+        <h3>Concurrent 100+ sessions execution</h3>
+        <p>We execute hundreds of script execution for various web applications, platforms, ERP and product concurrently.</p>
         </div>
     </li>
     </ul>

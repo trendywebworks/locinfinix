@@ -5,9 +5,8 @@
     <div class="content split">
     <div class="copy-block">
         <p class="eyebrow">CONTACT US</p>
-        <h2>Lets start <br>Working</h2>
-        <p>Because they are hard, because that goal will serve to organize and measure the best of our energies and
-        skills, because that challenge is one that we are willing to accept one we are.</p>
+        <h2>We'd Love to Hear About Your Project</h2>
+        <p>Share a few details about your project, and we'll reach out to discuss the right approach for your markets, platforms, and timeline.</p>
     </div>
     <form class="contact-form">
         <input type="text" placeholder="NAME" required>
