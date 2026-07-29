@@ -478,7 +478,7 @@ p {
   color: #bfbfbf;
   font-size: 20px;
   line-height: 1.75;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .dot-link {
@@ -1120,7 +1120,7 @@ p {
   color: transparent;
   -webkit-text-stroke: 1px rgba(255, 255, 255, .9);
   text-stroke: 1px rgba(255, 255, 255, .9);
-  font-size: 78px;
+  font-size: 60px;
   line-height: .78;
   font-weight: 700;
   letter-spacing: 0;
@@ -1146,8 +1146,31 @@ p {
 
 .contact-form {
   display: grid;
-  gap: 36px;
   padding-top: 10px;
+}
+
+.contact-form form,
+.contact-form .wpcf7-form {
+  display: grid;
+  gap: 36px;
+}
+
+.contact-form p {
+  margin: 0;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 10px;
+  color: #000;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.contact-form .wpcf7-form-control-wrap {
+  display: block;
 }
 
 .contact-form input,
@@ -1155,7 +1178,7 @@ p {
   width: 100%;
   border: 0;
   border-bottom: 3px solid #111;
-  padding: 0 10px 12px;
+  padding: 0 10px 10px;
   font: inherit;
   color: #000;
   font-size: 16px;
@@ -1165,11 +1188,11 @@ p {
 }
 
 .contact-form input {
-  height: 40px;
+  height: 32px;
 }
 
 .contact-form textarea {
-  min-height: 164px;
+  min-height: 128px;
   resize: vertical;
 }
 
@@ -1180,23 +1203,46 @@ p {
   font-weight: 700;
 }
 
+.contact-form input[type="submit"],
 .contact-form button {
+  appearance: none;
   justify-self: stretch;
-  margin-top: 10px;
+  width: 100%;
+  margin-top: 0;
   min-width: 0;
   min-height: 59px;
-  border: 2px solid var(--green);
+  padding: 0 28px;
+  border: 0;
+  border-bottom: 0;
   border-radius: 999px;
   background: var(--green);
   color: #fff;
   font-weight: 700;
   letter-spacing: 2px;
+  text-transform: uppercase;
   cursor: pointer;
+  transition: background .25s ease, color .25s ease;
 }
 
+.contact-form input[type="submit"]:hover,
 .contact-form button:hover {
   background: #111;
   color: var(--green);
+}
+
+.contact-form .wpcf7-spinner {
+  margin: 0;
+}
+
+.contact-form .wpcf7-not-valid-tip {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.contact-form .wpcf7-response-output {
+  margin: 0;
 }
 
 .form-status {
@@ -1506,7 +1552,7 @@ p {
   }
 
   .milestone-grid strong {
-    font-size: 66px;
+    font-size: 50px;
   }
 
   .milestone-grid h3 {
@@ -1985,8 +2031,12 @@ p {
   }
 
   .contact-form {
-    gap: 28px;
     padding-top: 0;
+  }
+
+  .contact-form form,
+  .contact-form .wpcf7-form {
+    gap: 28px;
   }
 
   .skill strong {
@@ -2007,7 +2057,7 @@ p {
   }
 
   .milestone-grid strong {
-    font-size: 62px;
+    font-size: 50px;
   }
 
   .milestone-grid h3 {
