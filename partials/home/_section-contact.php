@@ -9,7 +9,9 @@
         <p>Share a few details about your project, and we'll reach out to discuss the right approach for your markets, platforms, and timeline.</p>
     </div>
 
-    <?php echo apply_shortcodes( '[contact-form-7 id="921f64f" title="Contact Form"]' ); ?>
+    <div class="contact-form">
+        <?php echo apply_shortcodes( '[contact-form-7 id="921f64f" title="Contact Form"]' ); ?>
+    </div>
 
     </div>
 </section>  

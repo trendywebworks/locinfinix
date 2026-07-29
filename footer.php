@@ -27,7 +27,7 @@
       <div class="footer-contact">
         <div class="footer-details">
           <h3>India Office</h3>
-          <p>Offshore Delivery Center- Coming Soon in India</p>
+          <p>Offshore Delivery Center - Pune, India- Coming Soon</p>
         </div>
       </div>
     </div>

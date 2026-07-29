@@ -97,7 +97,11 @@ const skillObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll(".skill").forEach((skill) => skillObserver.observe(skill));
 
-document.querySelector(".contact-form").addEventListener("submit", (event) => {
-  event.preventDefault();
-  event.currentTarget.querySelector(".form-status").textContent = "Thank you. This static demo form is ready to connect.";
-});
+const staticContactForm = document.querySelector(".contact-form form");
+
+if (staticContactForm && staticContactForm.querySelector(".form-status")) {
+  staticContactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    event.currentTarget.querySelector(".form-status").textContent = "Thank you. This static demo form is ready to connect.";
+  });
+}
